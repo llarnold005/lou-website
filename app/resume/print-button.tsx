@@ -1,0 +1,1 @@
+"use client";export default function PrintButton(){return <button className="solid-link" style={{border:0,cursor:"pointer",marginTop:0}} onClick={()=>window.print()}>Print / Save as PDF ↗</button>}
