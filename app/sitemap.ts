@@ -1,0 +1,1 @@
+import type {MetadataRoute} from "next";import {articles} from "@/lib/content";export default function sitemap():MetadataRoute.Sitemap{const base="https://louis-arnold.vercel.app";return ["","/about","/writing","/projects","/contact",...articles.map(a=>"/writing/"+a.slug)].map(p=>({url:base+p,changeFrequency:"monthly" as const,priority:p===""?1:0.7}))}
