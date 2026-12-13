@@ -16,14 +16,14 @@ const stages = [
 export default function Watchers() {
   return (
     <div className="container inner resistance">
-      <Link className="text-link" href="/projects">← All projects</Link>
+      <Link className="text-link" href="/projects"> All projects</Link>
       <div className="section-code" style={{marginTop:24}}>WAVFRONT / INDEPENDENT ENGINEERING</div>
       <h1 className="page-title">The Watchers.<br/><em>Evidence before action.</em></h1>
       <p className="page-summary">Agentic Cyber Operations &amp; Intelligence. Building an evidence-driven security operations workflow that combines reliable data engineering with AI-assisted investigation and human accountability.</p>
       <p className="content-note">Engineering prototype · In active development · Synthetic telemetry only</p>
 
       <section className="project-box">
-        <div className="project-status"><span>THE MISSION</span><span>● IN DEVELOPMENT</span></div>
+        <div className="project-status"><span>THE MISSION</span><span> IN DEVELOPMENT</span></div>
         <h2>AI FOR SECURITY<span>.</span></h2>
         <p className="project-tagline">Evidence first. Intelligence second. Human judgment always.</p>
         <p className="res-copy">Security teams face fragmented identity, endpoint, cloud and network telemetry. Investigation requires more than an alert: analysts must reconstruct context, determine whether evidence supports a conclusion, and justify every response. The Watchers explores an auditable workflow that helps analysts assemble and reason over evidence without treating a model as an unquestionable authority.</p>
@@ -59,11 +59,11 @@ export default function Watchers() {
         <h2>Explore the engineering.</h2>
         <p className="res-copy-light">The Watchers is an independent WavFront project. The repositories are private while the architecture matures. Access is reviewed individually for technical review or collaboration. No employer-confidential information, customer data, live containment, or commercial availability is represented here.</p>
         <div className="res-grid two">
-          <div><h3>Repository access</h3><p>View the WavFront organization and request access with your GitHub username and purpose.</p><a className="text-link" href="https://github.com/orgs/WavFront/repositories" target="_blank" rel="noopener noreferrer">WavFront on GitHub ↗</a></div>
-          <div><h3>Discuss the project</h3><p>Interested in SOC engineering, reliable security data pipelines or evidence-grounded agentic systems?</p><Link className="solid-link" href="/contact">Request a technical conversation ↗</Link></div>
+          <div><h3>Repository access</h3><p>View the WavFront organization and request access with your GitHub username and purpose.</p><a className="text-link" href="https://github.com/orgs/WavFront/repositories" target="_blank" rel="noopener noreferrer">WavFront on GitHub </a></div>
+          <div><h3>Discuss the project</h3><p>Interested in SOC engineering, reliable security data pipelines or evidence-grounded agentic systems?</p><Link className="solid-link" href="/contact">Request a technical conversation </Link></div>
         </div>
       </section>
-      <section className="res-cta"><div className="section-code">RELATED INITIATIVE</div><h2>Securing the AI era.</h2><p>Explore The Resistance, a complementary security-for-AI initiative.</p><Link className="solid-link" href="/projects">Explore The Resistance ↗</Link></section>
+      <section className="res-cta"><div className="section-code">RELATED INITIATIVE</div><h2>Securing the AI era.</h2><p>Explore The Resistance, a complementary security-for-AI initiative.</p><Link className="solid-link" href="/projects">Explore The Resistance </Link></section>
     </div>
   );
 }
