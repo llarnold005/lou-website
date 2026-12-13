@@ -6,3 +6,41 @@
 .res-section{padding:70px 0;border-bottom:1px solid var(--line)}.res-section h2,.res-cta h2{font:800 clamp(32px,5vw,60px)/1.15 Manrope,sans-serif;letter-spacing:-2px;margin:24px 0 35px}.res-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.res-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.res-grid>div{border:1px solid var(--line);padding:28px}.res-grid small,.res-example small{font:500 11px 'DM Mono',monospace;color:var(--blue)}.res-grid h3,.res-example h3{font:700 24px Manrope,sans-serif;letter-spacing:-.7px}.res-grid p,.res-example p,.res-copy-light{line-height:1.8;color:#59636f}.res-copy{max-width:850px;line-height:1.85;color:#c5cede;font-size:17px}.res-copy-light{max-width:850px;margin-top:32px}.res-example{margin-top:28px;padding:30px;background:#e4e8f5}.res-cta{margin-top:70px;padding:50px;background:#172234;color:white}.res-cta .section-code{color:#a9b8e3}.res-cta p{max-width:760px;line-height:1.8;color:#c5cede}.res-cta .res-fine{font-size:12px}.resistance .project-box{margin-top:50px}@media(max-width:650px){.res-grid,.res-grid.two{grid-template-columns:1fr}.res-section{padding:45px 0}.res-cta{padding:28px}.res-grid>div{padding:22px}}
 
 .resume{max-width:1000px}.resume h1{margin-bottom:15px}.resume .resume-role{font-size:22px;color:var(--muted);line-height:1.5}.resume-section{border-top:1px solid var(--line);padding:32px 0}.resume-section h2{font:800 26px Manrope,sans-serif;letter-spacing:-1px}.resume-job{margin:28px 0}.resume-job h3{margin-bottom:6px;font:700 20px Manrope,sans-serif}.resume-job p,.resume-section li,.resume-section p{line-height:1.75;color:#45515f}.resume-job li{margin:8px 0}.resume-actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:30px 0 45px}@media print{.header,.footer,.resume-actions{display:none!important}.resume{width:100%;padding:0!important}.resume h1{font-size:38px;letter-spacing:-1px}.resume-section{padding:12px 0}.resume-job{break-inside:avoid}body{background:white;color:black}.resume .page-summary{font-size:14px}.resume-section li,.resume-section p{font-size:12px}}
+
+/* Selected engineering: independent project carousels */
+.portfolio-showcase .page-title{margin-bottom:20px}
+.showcase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:48px}
+.showcase-card{min-width:0;background:#111d2d;color:#f5f7ff;border:1px solid #34445d;overflow:hidden;--project-accent:#9aabff}
+.showcase-watchers{--project-accent:#8fcbeb;background:#122333}
+.showcase-top{display:flex;justify-content:space-between;gap:12px;padding:20px 24px;border-bottom:1px solid #ffffff22;font:10px/1.5 'DM Mono',monospace;letter-spacing:.8px;color:#c2cce0}
+.showcase-window{overflow:hidden}
+.showcase-track{display:flex;transition:transform .65s cubic-bezier(.22,.8,.24,1)}
+.showcase-slide{flex:0 0 100%;min-width:0;height:380px;padding:30px 28px;position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,#4567a524,transparent 65%),linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:auto,32px 32px,32px 32px}
+.showcase-slide>*{position:relative;z-index:1}
+.showcase-kicker{font:10px 'DM Mono',monospace;letter-spacing:1.5px;color:var(--project-accent);margin-bottom:20px}
+.showcase-identity h2{font:800 clamp(42px,5vw,72px)/1.03 Manrope,sans-serif;letter-spacing:-3px;margin:0;max-width:100%;overflow-wrap:anywhere}
+.showcase-identity h2 span{color:var(--project-accent)}
+.showcase-slide p{font-size:16px;line-height:1.65;color:#c8d2e1;margin:20px 0 0;max-width:36ch}
+.showcase-orbit{position:absolute;z-index:0;right:-100px;top:-60px;width:360px;height:360px;border:1px solid #8ca9ff30;border-radius:50%;display:grid;place-items:center}
+.showcase-orbit i{position:absolute;border:1px solid #8ca9ff28;border-radius:50%;width:80%;height:80%}
+.showcase-orbit i:nth-child(2){width:60%;height:60%}.showcase-orbit i:nth-child(3){width:40%;height:40%}
+.showcase-concept h3{font:800 clamp(28px,3vw,43px)/1.17 Manrope,sans-serif;letter-spacing:-1.4px;margin:0}
+.showcase-architecture{justify-content:center}
+.showcase-flow{display:grid;gap:10px}
+.showcase-node{position:relative;display:flex;align-items:center;gap:13px;min-height:55px;padding:8px 13px;border:1px solid #708bb46b;background:#20334bcc}
+.showcase-node:not(:last-child):after{content:"";position:absolute;left:24px;top:100%;height:11px;width:1px;background:var(--project-accent)}
+.showcase-node-index{color:var(--project-accent);font:11px 'DM Mono',monospace}
+.showcase-node strong,.showcase-node small{display:block}
+.showcase-node strong{font-size:14px}.showcase-node small{font-size:11px;color:#c1cde0;margin-top:3px}
+.showcase-controls{display:flex;flex-wrap:wrap;gap:4px;padding:12px 18px;border-top:1px solid #ffffff22}
+.showcase-controls button{font:600 11px 'DM Sans',sans-serif;background:transparent;color:#c3cfe1;border:1px solid transparent;padding:10px 8px;cursor:pointer}
+.showcase-controls button[aria-pressed=true]{border-bottom-color:var(--project-accent);color:#fff}
+.showcase-controls .showcase-pause{margin-left:auto}
+.showcase-controls button:focus-visible,.showcase-link:focus-visible{outline:2px solid var(--project-accent);outline-offset:3px}
+.showcase-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 24px;border-top:1px solid #ffffff22;font-size:14px;font-weight:700}
+.showcase-link{display:inline-block;background:var(--project-accent);color:#101c2c;padding:13px 16px;font-size:12px;white-space:nowrap}
+.showcase-link:hover{background:#fff}
+.showcase-note{font-size:12px;line-height:1.7;color:var(--muted);margin-top:24px;max-width:75ch}
+@media(max-width:850px){.showcase-grid{grid-template-columns:1fr}.showcase-slide{height:360px}.showcase-identity h2{font-size:clamp(46px,9vw,76px)}}
+@media(max-width:420px){.showcase-top,.showcase-bottom{padding:15px 14px}.showcase-slide{padding:24px 16px;height:365px}.showcase-controls{padding:10px 8px}.showcase-controls button{padding:9px 5px}.showcase-node{padding:7px 10px}.showcase-top{font-size:9px;letter-spacing:.1px}.showcase-identity h2{font-size:44px}}
+@media(prefers-reduced-motion:reduce){.showcase-track{transition:none}}

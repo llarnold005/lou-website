@@ -63,7 +63,7 @@ export default function Watchers() {
           <div><h3>Discuss the project</h3><p>Interested in SOC engineering, reliable security data pipelines or evidence-grounded agentic systems?</p><Link className="solid-link" href="/contact">Request a technical conversation </Link></div>
         </div>
       </section>
-      <section className="res-cta"><div className="section-code">RELATED INITIATIVE</div><h2>Securing the AI era.</h2><p>Explore The Resistance, a complementary security-for-AI initiative.</p><Link className="solid-link" href="/projects">Explore The Resistance </Link></section>
+      <section className="res-cta"><div className="section-code">RELATED INITIATIVE</div><h2>Securing the AI era.</h2><p>Explore The Resistance, a complementary security-for-AI initiative.</p><Link className="solid-link" href="/projects/the-resistance">Explore The Resistance </Link></section>
     </div>
   );
 }
