@@ -44,3 +44,14 @@
 @media(max-width:850px){.showcase-grid{grid-template-columns:1fr}.showcase-slide{height:360px}.showcase-identity h2{font-size:clamp(46px,9vw,76px)}}
 @media(max-width:420px){.showcase-top,.showcase-bottom{padding:15px 14px}.showcase-slide{padding:24px 16px;height:365px}.showcase-controls{padding:10px 8px}.showcase-controls button{padding:9px 5px}.showcase-node{padding:7px 10px}.showcase-top{font-size:9px;letter-spacing:.1px}.showcase-identity h2{font-size:44px}}
 @media(prefers-reduced-motion:reduce){.showcase-track{transition:none}}
+
+/* Explicit foregrounds for dark project surfaces; avoid inherited dark text. */
+.showcase-card,.showcase-card .showcase-slide,.showcase-card .showcase-bottom{color:#f5f7ff}
+.showcase-card .showcase-identity h2,.showcase-card .showcase-concept h3,.showcase-card .showcase-node strong,.showcase-card .showcase-bottom>span{color:#ffffff}
+.showcase-card .showcase-slide p,.showcase-card .showcase-node small,.showcase-card .showcase-top{color:#d0daeb}
+.showcase-card .showcase-kicker,.showcase-card .showcase-node-index,.showcase-card .showcase-identity h2 span{color:var(--project-accent)}
+.showcase-card .showcase-controls button{color:#d0daeb}
+.showcase-card .showcase-controls button[aria-pressed=true]{color:#ffffff}
+.showcase-card a.showcase-link{color:#101c2c;background:var(--project-accent)}
+.showcase-card a.showcase-link:hover{color:#101c2c;background:#ffffff}
+.project-box h2,.res-cta h2,.feature-copy h2,.feature-graphic{color:#ffffff}
