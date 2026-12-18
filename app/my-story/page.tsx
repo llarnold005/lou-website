@@ -28,8 +28,8 @@ export default function MyStory() {
       <p>At Ramsay High School, I’d sit through a lesson and still have trouble grasping the material. Maybe you know that feeling. The person teaching has moved on, the people around you seem ready to go with them, and you’re still trying to work out what happened two steps back. By the time you figure out how to phrase your question, you’d have to ask everybody to go back with you.</p>
       <p>That’s a lonely place to be in a room full of people.</p>
       <p>I carried that feeling with me to the University of Alabama. My grades were low there, too. Somewhere along the way, I got into the habit of answering a much bigger question than any professor had asked me. I’d get a grade back on one piece of work and use it to decide how far I could go in life.</p>
-      <p>During my junior year, I deployed to Afghanistan with the Army National Guard. I served as a combat engineer sergeant. When I came home, I still had a degree to finish, and the academic struggles I’d had before I left were waiting for me.</p>
-      <p>Looking back, I’m struck by how differently I judged myself in those two parts of my life. I could give myself credit for taking on responsibility as a soldier. In a classroom, I could forget every difficult thing I’d ever done the minute I felt lost.</p>
+      <p>During my junior year, I deployed to Afghanistan with the United States military. When I came home, I still had a degree to finish, and the academic struggles I’d had before I left were waiting for me.</p>
+      <p>Looking back, I’m struck by how differently I judged myself in those two parts of my life. I could give myself credit for taking on responsibility during my deployment. In a classroom, I could forget every difficult thing I’d ever done the minute I felt lost.</p>
       <p>In 2017, I graduated with a bachelor’s degree in criminology and a minor in cyber criminology. I’m proud of that degree. I know how many reasons I had to wonder if I’d ever finish it.</p>
 
       <h2>One lonely night in Houston</h2>
