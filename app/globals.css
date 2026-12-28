@@ -113,3 +113,41 @@
 @media(max-width:1050px){.header nav{gap:20px}.speaking-hero{gap:35px}.speaking-request-section{gap:36px}}
 @media(max-width:800px){.speaking-hero,.speaking-request-section{grid-template-columns:1fr}.speaking-portrait{max-width:280px}.speaking-topic-grid,.speaking-formats{grid-template-columns:1fr}.speaking-topic-grid h3{margin-top:25px}.speaking-topics,.speaking-request-section{margin-top:55px;padding-top:38px}.speaking-request-intro .content-note{margin-bottom:0}}
 @media(max-width:510px){.speaking-fields{grid-template-columns:1fr}.speaking-form,.speaking-draft{padding:20px}.speaking-hero{gap:28px}.speaking-hero .page-title{font-size:clamp(47px,11vw,63px)}.speaking-topic-grid article{padding:22px}.speaking-primary,.speaking-secondary{font-size:12px;min-height:44px}.header nav{gap:13px}}
+
+/* Personal volcano insignia: a quiet, decorative watermark, not a new brand color. */
+main {
+  background-image: url('/images/volcano-watermark.svg');
+  background-repeat: no-repeat;
+  background-size: clamp(440px, 66vw, 940px) auto;
+  background-position: right 1vw top 22vh;
+  background-attachment: fixed;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-color: #ffc18a;
+  -webkit-mask: url('/images/volcano-watermark.svg') no-repeat right 1vw center / clamp(490px, 68vw, 980px) auto;
+  mask: url('/images/volcano-watermark.svg') no-repeat right 1vw center / clamp(490px, 68vw, 980px) auto;
+  opacity: .85;
+}
+.hero .orb { display: none; }
+/* Keep the mark faintly visible through the editorial section backgrounds. */
+.writing { background-color: #eeefecc7; }
+.outro { background-color: #dfe4f5d9; }
+@media (max-width: 650px) {
+  main {
+    background-attachment: scroll;
+    background-size: min(96vw, 470px) auto;
+    background-position: right 0 top 140px;
+  }
+  .hero::before {
+    -webkit-mask-position: right 0 center;
+    mask-position: right 0 center;
+    -webkit-mask-size: min(96vw, 470px) auto;
+    mask-size: min(96vw, 470px) auto;
+    opacity: .78;
+  }
+}
+@media print { main { background-image: none !important; } .hero::before { display: none !important; } }
