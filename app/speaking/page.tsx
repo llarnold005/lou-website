@@ -34,7 +34,7 @@ export default function SpeakingPage() {
           <div className="speaking-hero-note">Conferences · Industry events · Community programs · Universities</div>
         </div>
         <aside className="speaking-portrait">
-          <img className="profile-portrait" src="/images/louis-arnold-headshot-polished.webp" alt="Portrait of Louis Arnold" width={840} height={1050} loading="eager" decoding="async" />
+          <img className="profile-portrait" src="/images/louis-arnold-headshot-adjusted.webp" alt="Portrait of Louis Arnold" width={840} height={1050} loading="eager" decoding="async" />
           <div><strong>Louis Arnold</strong><span>ENGINEER · FUTURIST · MAVERICK · ADVOCATE</span></div>
           <Link href="/about" className="text-link">Speaker background <ArrowUpRight size={13} aria-hidden="true" /></Link>
         </aside>
