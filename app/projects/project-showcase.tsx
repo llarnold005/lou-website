@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 
 const projects = [
   {
-    id: "resistance", number: "01", name: "The Resistance", label: "SECURITY FOR AI",
+    id: "resistance", number: "02", name: "The Resistance", label: "SECURITY FOR AI",
     tagline: "We cannot secure what we cannot observe.",
     concept: "Making AI actions visible, understandable and investigable.",
     description: "Connect agent identity, tool calls, authorization and execution outcomes into evidence that security teams can use.",
@@ -18,15 +18,15 @@ const projects = [
     href: "/projects/the-resistance"
   },
   {
-    id: "watchers", number: "02", name: "The Watchers", label: "AI FOR SECURITY",
+    id: "watchers", number: "01", name: "The Watchers", label: "AI FOR SECURITY",
     tagline: "Evidence before action.",
     concept: "Intelligence for the modern security operations center.",
     description: "Transform fragmented security telemetry into deterministic alerts, bounded AI investigations and human-governed response.",
     architecture: [
       ["Security telemetry", "Identity, endpoint, cloud, network"],
       ["Java core", "Ingestion, storage and detection"],
-      ["Python investigator", "Scoped evidence retrieval"],
-      ["Human governance", "Policy, approval and response"]
+      ["Python agent (planned)", "Scoped evidence retrieval"],
+      ["Human governance (planned)", "Policy, approval and response"]
     ],
     href: "/projects/the-watchers"
   }
@@ -86,5 +86,5 @@ function ProjectWidget({ project }: { project: typeof projects[number] }) {
 }
 
 export default function ProjectShowcase() {
-  return <div className="showcase-grid">{projects.map(project => <ProjectWidget key={project.id} project={project}/>)}</div>;
+  return <div className="showcase-grid">{[projects[1], projects[0]].map(project => <ProjectWidget key={project.id} project={project}/>)}</div>;
 }
