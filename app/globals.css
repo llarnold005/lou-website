@@ -184,3 +184,11 @@ main {
 
 /* Molten preview: warm metal rather than electric blue. */
 .hero .hero-bottom strong{color:#fff}.hero h1 em{color:#ffb580}.solid-link{color:#211813}.repo-access .solid-link,.speaking-primary{color:#fff}.watchers-actions .solid-link{color:#211813}.watchers-feature-copy{background:radial-gradient(ellipse at 12% 100%,#673b2180,transparent 65%)}
+
+/* About: the personal volcano insignia doubles as a story link. */
+.about-story-link{display:grid;grid-template-columns:64px minmax(0,1fr) 20px;align-items:center;gap:12px;margin-top:25px;padding:18px 14px;background:#211c19;border:1px solid #6c4935;color:#f6ae79;min-height:88px;transition:background .2s,border-color .2s,transform .2s}
+.about-story-mark{display:block;width:100%;height:auto;color:#f6ae79}
+.about-story-copy{display:grid;gap:4px}.about-story-copy strong{font:800 19px/1.2 Manrope,sans-serif;color:#fff}.about-story-copy>span{font-size:12px;line-height:1.4;color:#d9cbbf}.about-story-arrow{color:#f6ae79;font-size:21px;justify-self:end}
+.about-story-link:hover{background:#3a271d;border-color:#f6ae79;transform:translateY(-2px)}.about-story-link:focus-visible{outline:3px solid #a74919;outline-offset:4px}
+@media(max-width:650px){.about-story-link{grid-template-columns:54px minmax(0,1fr) 15px;gap:10px;padding:15px 12px}.about-story-copy strong{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.about-story-link{transition:none}.about-story-link:hover{transform:none}}
