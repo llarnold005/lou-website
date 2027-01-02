@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { RepositoryAccess } from "../repository-access";
 import { WatchersArchitecture, WatchersProductBrief } from "../watchers-overview";
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ export default function Watchers() {
           <p className="page-summary">A separate Python and FastAPI service is the foundation for an investigation agent that will help analysts turn a detection into an evidence-backed triage recommendation.</p>
           <p className="res-copy-light">The Java core remains the source of truth. The agent is designed to operate after detection, with scoped read-only tools and explicit checks for missing or conflicting evidence.</p>
           <a className="text-link" href="https://github.com/WavFront/the-watchers-agent" target="_blank" rel="noopener noreferrer">The Watchers Agent on GitHub ↗</a>
-          <p className="showcase-note">Private repository. Code access requires an approved invitation.</p>
+          <p className="showcase-note">Private repository. Code access requires an approved invitation. <a className="text-link" href="#repository-access">Request GitHub access ↗</a></p>
         </div><div className="watchers-agent-panel">
           <span className="watchers-label">PLANNED INVESTIGATION LOOP</span>
           <ol><li><strong>Receive an alert</strong><span>Start with a deterministic detection.</span></li><li><strong>Retrieve context</strong><span>Use scoped evidence tools.</span></li><li><strong>Draft a finding</strong><span>Cite source events; flag what is unknown.</span></li><li><strong>Validate and defer</strong><span>Check citations; route to an analyst for review.</span></li></ol>
@@ -49,11 +50,9 @@ export default function Watchers() {
         <div className="section-code">05 / TECHNICAL REVIEW</div>
         <h2>Explore the engineering.</h2>
         <p className="res-copy-light">The Watchers is an independent WavFront project using synthetic scenarios. Repositories are private while development continues; access is reviewed individually.</p>
-        <div className="res-grid two">
-          <div><h3>Repository access</h3><p>Review the engineering vision, and request access with your GitHub username and purpose.</p><a className="text-link" href="https://github.com/orgs/WavFront/repositories" target="_blank" rel="noopener noreferrer">WavFront on GitHub ↗</a></div>
-          <div><h3>Discuss the project</h3><p>Interested in reliable SOC engineering, evidence-led investigations or responsible agentic systems?</p><Link className="solid-link" href="/contact">Request a technical conversation →</Link></div>
-        </div>
+        <p><Link className="text-link" href="/contact">Request a technical conversation →</Link></p>
       </section>
+      <RepositoryAccess project="The Watchers (specify Core, Agent, or Simulation Lab)"/>
       <section className="res-cta"><div className="section-code">RELATED INITIATIVE / SECURITY FOR AI</div><h2>Securing the AI era.</h2><p>Explore The Resistance, a complementary initiative focused on the security and accountability of enterprise AI agents.</p><Link className="solid-link" href="/projects/the-resistance">Explore The Resistance →</Link></section>
     </div>
   );

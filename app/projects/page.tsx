@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ProjectShowcase from "./project-showcase";
+import { RepositoryAccess } from "./repository-access";
 import { WatchersArchitecture, WatchersProductBrief } from "./watchers-overview";
 
 export const metadata: Metadata = {
@@ -20,7 +21,7 @@ export default function Projects() {
           <h2 id="featured-watchers">The Watchers<span>.</span></h2>
           <h3>Evidence before action.</h3>
           <p>Security operations, reimagined around reliable data, traceable detection and responsible AI-assisted investigation.</p>
-          <div className="watchers-actions"><Link className="solid-link" href="/projects/the-watchers">Explore The Watchers →</Link><Link className="watchers-secondary" href="/projects/the-watchers#agent">The Watchers Agent ↗</Link></div>
+          <div className="watchers-actions"><Link className="solid-link" href="/projects/the-watchers">Explore The Watchers →</Link><Link className="watchers-secondary" href="/projects/the-watchers#agent">The Watchers Agent ↗</Link><a className="watchers-secondary" href="#repository-access">Request GitHub access ↗</a></div>
         </div>
         <div className="watchers-feature-status">
           <span className="watchers-label">ENGINEERING SYSTEM / IN DEVELOPMENT</span>
@@ -38,6 +39,7 @@ export default function Projects() {
         <ProjectShowcase/>
         <p className="showcase-note">Independent engineering initiatives in development. Architecture panels illustrate target designs, not fully deployed systems.</p>
       </section>
+      <RepositoryAccess/>
     </div>
   );
 }
